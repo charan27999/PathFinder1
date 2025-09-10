@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav id="desktop-nav">
+      <div class="logo">PathFinder</div>
+      <div>
+        <ul class="nav-links">
+          <li><a href="#about">About</a></li>
+          <li><a href="#job-site">Job Side</a></li>
+          <li><a href="#business-site">Business Side</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </nav>
+    <section id="profile">
+      <div class="section__pic-container">
+        <img src="./images/projectimage.jpeg" alt="project image" />
+      </div>
+      <div class="section__text">
+        <h1 class="title">Explore<br>Decide<br>Achieve</h1>
+        <!-- <p class="section__text__p2">project information</p> -->
+        <div class="btn-container">
+          <button class="btn btn-color" type="button">Explore Career Paths</button>
+        </div>
+      </div>
+    </section>
+    <!-- about -->
+    <section id="about">
+      <h1 class="title">About</h1>
+      <div class="section-container">
+        <div class="section__pic-container1">
+          <img
+            src="./images/projectimage2.webp"
+            alt="Profile picture"
+            class="about-pic"
+          />
+        </div>
+        <div class="about-details-container">
+          <div class="about-containers">
+            <div class="details-container">
+              <img
+                src="./images/projectimage3.jpg"
+                alt="icon"
+                class="icon"
+              />
+              <h3>Nothing Will Work </br>Unless You Do.</h3>
+            </div>
+            <div class="details-container">
+              <img
+                src="./images/projectimge4.webp"
+                alt="icon"
+                class="icon"
+              />
+              <h3>opportunities don't happen,</br> you create them.</h3>
+            </div>
+          </div>
+          <div class="text-container">
+            <p>
+              This portfolio is designed to guide graduates in navigating career paths after completing B.Tech or higher studies.</br>
+              It provides a clear overview of opportunities in software, mechanical/industrial, and business domains, highlighting:</br>
+              Career pathways in each sector.</br>
+              Pros, cons, and growth opportunities to make informed choices.</br>
+              Step-by-step guidance on skills, certifications, and practical experiences.</br>
+              The goal of this project is to empower graduates to make strategic decisions based on their interests, skills, and long-term goals,</br>
+              and to demonstrate that with proper planning, every path can lead to meaningful and rewarding career growth
+            </p>
+          </div>
+        </div>
+      </div>
+      <!-- <img src="./images/arrow.png" alt="Arrow icon" class="icon arrow" 
+      onclick="location.href='./#job-site'"
+      /> -->
+    </section>
+<!-- job site -->
+<section id="job-site" class="job-class">
+      <h1>JOB SIDE</h1>
+      <h2 style="color: rgb(85, 73, 172)">Choose Your Future</h2>
+      <p><i>Click on a card to see more details.</i></p>
+
+      <!-- Tabs -->
+      <div class="tabs">
+        <button
+          class="tab-btn active"
+          onclick="showCategory('software', event)"
+        >
+          Software
+        </button>
+        <button class="tab-btn" onclick="showCategory('industrial', event)">
+          Industrial
+        </button>
+      </div>
+
+      <!-- Software Jobs -->
+      <div class="job-cards" id="software">
+        <div
+          class="job-card"
+          onclick="showDetails('Software Developer','Skills: Programming, Git, Problem Solving\nCompanies: Google, Microsoft\nSalary: $60k-$100k')"
+        >
+          <h3>Software Developer</h3>
+          <img src="./images/jobsite/softwareLogo.jpg" alt="Software Logo" />
+        </div>
+        <div
+          class="job-card"
+          onclick="showDetails('Data Analyst','Skills: SQL, Excel, Visualization\nCompanies: IBM, Deloitte\nSalary: $50k-$90k')"
+        >
+          <h3>Data Analyst</h3>
+          <img
+            src="https://upload.wikimedia.org/wikipedia/commons/5/51/IBM_logo.svg"
+            alt="IBM Logo"
+          />
+        </div>
+      </div>
+
+      <!-- Industrial Jobs -->
+      <div class="job-cards" id="industrial" style="display: none">
+        <div
+          class="job-card"
+          onclick="showDetails('Mechanical Engineer','Skills: CAD, Project Management\nCompanies: Siemens, GE\nSalary: $55k-$90k')"
+        >
+          <h3>Mechanical Engineer</h3>
+          <img src="./images/jobsite/mechanical.jpg" alt="Mechanical Logo" />
+        </div>
+        <div
+          class="job-card"
+          onclick="showDetails('Electrical Engineer','Skills: Circuit Design, Automation\nCompanies: ABB, Honeywell\nSalary: $50k-$85k')"
+        >
+          <h3>Electrical Engineer</h3>
+          <img src="./images/jobsite/electricity.jpg" alt="Electrical Logo" />
+        </div>
+      </div>
+
+      <!-- Modal -->
+      <div id="jobModal" class="modal">
+        <div class="modal-content">
+          <span class="close" onclick="closeModal()">&times;</span>
+          <h2 id="modalTitle"></h2>
+          <p id="modalDetails"></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- business site -->
+     <section id="business-site">
+        <h2 id="h2">START YOUR CAREER WITH BUSSINESS</h2>
+          <p id="p">!!Explore bussiness oportunities!!</p>
+
+        <div id="send">
+           <p>Please click any of the button to get information....</p> 
+       </div>
+        <div id="bdiv">
+            <tr>
+                 <td>
+            <button id="b1"  class="but">WHAT IS BUSSINESS</button>
+                </td>
+             <td>
+            <button id="b2" class="but">DIFF B/W JOB&BUSSINESS</button>
+             </td>
+                 <td>
+            <button id="b3" class="but">BUSSINESS TYPES</button>
+                </td>
+           </tr>
+
+        </div>
+
+         <button id="b4">x</button>
+          
+         <div id="get1" class="a"></div>
+         <div id="get2" class="a"></div>
+         <div id="get3" class="a"></div>
+      <!-- <img src="./images/arrow.png" alt="Arrow icon" class="icon arrow" 
+      onclick="location.href='./#job-site'"
+      /> -->
+    </section>
+    <!-- contact -->
+     <section id="contact">
+      <div class="contact-container">
+        <h2>Contact Us</h2>
+        <form id="contactForm">
+          <input type="text" id="name" placeholder="Your Name" required />
+          <input type="email" id="email" placeholder="Your Email" required />
+          <textarea
+            id="message"
+            placeholder="Your Message"
+            rows="5"
+            required
+          ></textarea>
+          <button type="submit">Send</button>
+        </form>
+
+        <!-- Success message -->
+        <p id="successMsg" class="hidden">✅ We will reach out to you soon!</p>
+      </div>
+    </section>
+    <script src="./index.js"></script>
+</body>
+</html>

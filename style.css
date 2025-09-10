@@ -1,0 +1,479 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap");
+* {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+    background-color: #F7F4EA;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+p {
+  color: rgb(85, 85, 85);
+}
+
+nav {
+  background-color: #A8BBA3;
+    display: flex;
+  justify-content: space-around;
+  align-items: center;
+  height: 17vh;
+}
+
+.nav-links {
+  display: flex;
+  gap: 2rem;
+  list-style: none;
+  font-size: 1.5rem;
+}
+a {
+  color: black;
+  text-decoration: none;
+  text-decoration-color: white;
+}
+a:hover {
+  color: black;
+  text-decoration: underline;
+  text-underline-offset: 1rem;
+  text-decoration-color: black ;
+  /* rgb(181, 181, 181) */
+}
+.logo {
+  font-size: 2rem;
+}
+.logo:hover {
+  cursor: default;
+}
+
+section{
+ /* background-color: #EBD9D1; */
+  padding-top: 4vh;
+  height: 96vh;
+  margin: 0 10rem;
+  box-sizing: border-box;
+  min-height: fit-content;
+  border-radius: 3px;
+}
+
+/* section one */
+#profile {
+  
+  display: flex;
+  justify-content: center;
+  gap: 5rem;
+  height: 80vh;
+}
+
+.section__pic-container {
+  display: flex;
+  height: 400px;
+  width: 400px;
+ 
+  margin: auto 0;
+}
+.section__pic-container img{
+    width: 100%;
+    height: 100%;
+     border-radius: 50%;
+}
+
+.section__text {
+  align-self: center;
+  text-align: center;
+}
+
+.section__text p {
+  font-weight: 600;
+}
+
+.section__text__p1 {
+  text-align: center;
+}
+
+.section__text__p2 {
+  font-size: 1.75rem;
+  margin-bottom: 1rem;
+}
+
+.title {
+  font-size: 2rem;
+  text-align: center;
+}
+
+.btn-container {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+}
+
+.btn {
+  font-weight: 600;
+  transition: all 300ms ease;
+  padding: 1rem;
+  width: 8rem;
+  border-radius: 2rem;
+}
+
+.btn-color {
+  border: rgb(53, 53, 53) 0.1rem solid;
+}
+
+
+.btn-color:hover {
+  background: rgb(53, 53, 53);
+  color: white;
+border: rgb(255, 255, 255) 0.1rem solid;
+cursor: pointer;
+}
+
+/* .btn-color:hover {
+  background: rgb(0, 0, 0);
+} */
+
+.btn-color{
+  background: none;
+}
+/* about */
+#about {
+  background-color: #EBD9D1;
+  position: relative;
+  margin-top: 10px;
+  margin-bottom: 10px;
+  padding: auto;
+}
+
+.about-containers {
+  gap: 2rem;
+  margin-bottom: 2rem;
+  margin-top: 2rem;
+}
+
+.about-details-container {
+  justify-content: center;
+  flex-direction: column;
+}
+
+.about-containers,
+.about-details-container {
+  display: flex;
+}
+.section__pic-container1 {
+  height: 400px;
+  width: 400px;
+  margin: auto 0;
+}
+
+.about-pic {
+    width: 100%;
+    height: 100%;
+  border-radius: 2rem;
+}
+
+.arrow {
+  position: absolute;
+  right: -5rem;
+  bottom: 2.5rem;
+}
+
+.details-container {
+  padding: 1.5rem;
+  flex: 1;
+  background: white;
+  border-radius: 2rem;
+  border: rgb(53, 53, 53) 0.1rem solid;
+  border-color: rgb(163, 163, 163);
+  text-align: center;
+}
+
+.section-container {
+  display: flex;
+  gap: 4rem;
+  height: 80%;
+}
+.icon {
+  cursor: pointer;
+  height: 2rem;
+}
+
+/* jobsite css */
+.job-class{
+  text-align: center;
+}
+.tabs {
+  margin: 40px 0;
+}
+.tab-btn {
+  padding: 10px 20px;
+  margin: 0 5px;
+  border-radius: 2px;
+  border-color: black;
+  background: #e1dede;
+  color: #121111;
+  font-weight: bold;
+  cursor: pointer;
+}
+.tab-btn.active,
+.tab-btn:hover {
+  background: #db6cc3;
+}
+
+/* Job Cards */
+#job-site h1 {
+  padding-top: 70px;
+  margin-bottom: 20px;
+  font-size: 50px;
+  text-decoration: underline;
+}
+#job-site p {
+  font-size: 30px;
+  font-family: "Trebuchet MS", "Lucida Sans Unicode", "Lucida Grande",
+    "Lucida Sans", Arial, sans-serif;
+}
+.job-cards {
+  display: flex;
+  justify-content: center;
+  gap: 80px;
+  flex-wrap: wrap;
+}
+.job-card {
+  text-decoration: underline;
+  background: #fefbfb;
+  border-radius: 10px;
+  color: rgb(6, 6, 7);
+  padding: 15px;
+  width: 220px;
+  cursor: pointer;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  transition: 0.3s;
+}
+.job-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 15px rgba(0, 0, 0, 0.2);
+}
+.job-card img {
+  border-radius: 5px;
+  width: 110px;
+  height: 70px;
+  object-fit: contain;
+  margin-top: 10px;
+}
+
+/* Modal */
+.modal {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.6);
+}
+.modal-content {
+  background: #fff;
+
+  margin: 10% auto;
+  padding: 20px;
+  border-radius: 10px;
+  width: 90%;
+  max-width: 500px;
+  text-align: left;
+  position: relative;
+}
+.close {
+  position: absolute;
+  top: 10px;
+  right: 15px;
+  font-size: 24px;
+  cursor: pointer;
+}
+
+/* Contact */
+.contact-section h2 {
+  font-size: 32px;
+  margin-top: 150px;
+  margin-bottom: 10px;
+}
+.contact-icons {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+}
+.contact-icons img {
+  width: 50px;
+  transition: transform 0.3s, filter 0.3s;
+}
+.contact-icons a:hover img {
+  transform: scale(1.2);
+  filter: drop-shadow(0 0 8px #888);
+}
+
+/**/
+#contact {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 50px;
+  
+}
+.contact-container{
+  margin-bottom: ;
+}
+
+#contact h2 {
+  margin-bottom: 20px;
+}
+
+#contact form {
+  max-width: 400px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+#contact input,
+#contact textarea {
+  background-color: #DCDCDC;
+  width: 200px;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  
+}
+
+#contact button {
+  width: 100px;
+  margin-left: 50px;
+  padding: 12px;
+  background: gray;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+#contact button:hover {
+  background: #005fcc;
+}
+
+#successMsg {
+  margin-top: 20px;
+  color: green;
+  font-weight: bold;
+}
+
+.hidden {
+  display: none;
+}
+/* business-site */
+
+#business-site{
+  background-color: #EBD9D1;
+}
+
+#get1{
+    height: 100px;
+    width: 360px;
+    /* border: 3px solid black; */
+    background-color: burlywood;
+    color: darkred;
+    margin-left: 430px;
+    border-radius: 10px;
+    padding-top: 10px;
+      text-align: center;
+} 
+#get2{
+    height: 100px;
+    width: 330px;
+    /* border: 3px solid black; */
+    background-color: burlywood;
+    color:darkred;
+    margin-left: 450px;
+    border-radius: 10px;
+     padding-top: 10px;
+       text-align: center;
+} 
+#get3{
+    height: 100px;
+    width: 360px;
+    /* border: 3px solid black; */
+    background-color: burlywood;
+    color: darkred;
+    margin-left: 450px;
+    border-radius: 10px;
+     padding-top: 10px;
+       text-align: center;
+} 
+
+.but{
+    height: 200px ;
+    width: 250px;
+    color: rgb(228, 228, 229);
+    border-radius: 10px;
+    margin-left: 25px;
+    margin-top: 30px;
+      text-align: center;
+   
+}
+#bdiv{
+    margin-top: 0px;
+    height: 300px;
+    width: 100%;
+      text-align: center;
+    /* border: 2px solid black; */
+}
+#b1{
+    background-image: url("https://cdn.pixabay.com/photo/2017/11/19/10/36/business-2962342_1280.jpg");
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+      text-align: center;
+}
+#b2{
+    background-image: url("https://cdn.pixabay.com/photo/2016/06/24/18/30/businessman-1477601_1280.jpg");
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+      text-align: center;
+}
+#b3{
+    background-image: url("https://media.istockphoto.com/id/1501815024/photo/black-and-white-spotted-cows-feed-on-hay-inside-dutch-farm-in-holland.jpg?s=2048x2048&w=is&k=20&c=i4H5yy6l5QJNagH7DZsMHkiEt6sx2IyhZtxEE0tjY1A="),url("https://media.istockphoto.com/id/1172650483/photo/what-a-good-looking-flock-of-goats.jpg?s=2048x2048&w=is&k=20&c=Zql5Kjqw2SEES3V5hmyEBh1h0BwQX7hxkfe2k_tHY_I="),url("https://media.istockphoto.com/id/1092610838/photo/she-loves-caring-for-the-chickens.jpg?s=2048x2048&w=is&k=20&c=AgClWuwcVaOefF4oU1cwIlQrNowuJI5hn_3xpfYsRAM=");
+     /* background-repeat: no-repeat; */ 
+    background-size:100px 100%,100px 100%,100px 100% ;
+      text-align: center;
+}
+#b4{
+    margin-left: 760px;
+    border: none;
+    background-color: unset;
+      text-align: center;
+}
+#send{
+    margin-top: 30px;
+    color: rgb(118, 4, 4);
+      text-align: center;
+}
+#p{
+    margin-top: 30px;
+    color: darkgreen;
+      text-align: center;
+}
+#h2{
+    font-style: italic;
+    color: rgb(35, 54, 3);
+      text-align: center;
+}
+.but:hover{
+    height: 205px;
+    width: 255px;
+   color: rgb(250, 7, 7);
+   font-size: larger;
+     text-align: center;
+}
+
+
